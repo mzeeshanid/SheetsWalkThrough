@@ -4,7 +4,7 @@
 
 The sample app for the article **[Mastering Sheets in SwiftUI: Every Presentation Style, With Examples](https://mzeeshan.me/blog/mastering-swiftui-sheets)**.
 
-Each sheet style from the article has its own screen: basic and item-driven sheets, detents and custom heights, backgrounds and corner radius, Maps-style background interaction, preventing swipe to dismiss, full screen covers, popovers on iPhone, inspectors, zoom transitions, presentation sizing and stacked sheets. Each row in the list shows the iOS version the API needs.
+Each sheet style from the article has its own screen: basic and item-driven sheets, detents and custom heights, backgrounds and corner radius, Maps-style background interaction, preventing swipe to dismiss, full screen covers, popovers on iPhone, inspectors, zoom transitions, presentation sizing with a self-sizing sheet that fits its content, and stacked sheets. Each row in the list shows the iOS version the API needs.
 
 ## Run
 

@@ -41,7 +41,7 @@ enum DemoCase: String, CaseIterable, Identifiable, Hashable {
         case .popover: "Popover on iPhone"
         case .inspector: "Inspector"
         case .zoom: "Zoom Transition"
-        case .sizing: "Presentation Sizing"
+        case .sizing: "Presentation Sizing & Self-Sizing"
         case .contentInteraction: "Content Interaction"
         case .stacked: "Stacked Sheets"
         }
@@ -78,7 +78,7 @@ enum DemoCase: String, CaseIterable, Identifiable, Hashable {
         case .zoom:
             "matchedTransitionSource with navigationTransition(.zoom) grows the sheet out of the view you tapped."
         case .sizing:
-            "presentationSizing picks .form, .page or .fitted sizes. It matters most on iPad."
+            "presentationSizing picks .form, .page or .fitted sizes on iPad. A self-sizing sheet measures its content and uses that height as its detent."
         case .contentInteraction:
             "presentationContentInteraction(.scrolls) makes a swipe scroll the content before it resizes the sheet."
         case .stacked:
